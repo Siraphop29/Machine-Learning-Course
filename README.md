@@ -50,7 +50,7 @@ Machine-Learning/
 
 **Computer Engineering Student**
 
-GitHub: [My GitHub Profile](https://github.com/)
+GitHub: [My GitHub Profile]((https://github.com/Siraphop29))
 
 ---
 
