@@ -1,4 +1,3 @@
-# Machine-Learning-Course
 # Machine Learning Course
 
 Welcome to my **Machine Learning Course** repository.
