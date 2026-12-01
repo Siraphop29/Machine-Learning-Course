@@ -3,11 +3,6 @@ V
 ## 🛠️ Technologies & Tools
 
 - Python
-- NumPy
-- Pandas
-- Matplotlib
-- Scikit-learn
-- Jupyter Notebook
 
 ## 🎯 Learning Objectives
 
