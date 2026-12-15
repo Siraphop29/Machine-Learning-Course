@@ -102,18 +102,31 @@ The clustering results show an imbalanced distribution, with most samples assign
 
 ## Visualization
 
-### EEG Data Distribution
+## Visualization
+
+### 1. EEG Data Distribution
 
 ![EEG Boxplot](figures/eeg_boxplot.png)
 
 The boxplot visualizes the distribution of EEG features and helps identify potential outliers.
 
-### PCA Clustering Visualization
+### 2. PCA Clustering Visualization
 
 ![PCA Clustering](figures/eeg_pca_clusters.png)
 
 PCA reduces the feature dimensions to two principal components, allowing the clustering results to be visualized in a 2D space.
 
+### 3. K-Means with RobustScaler
+
+![K-Means RobustScaler](figures/kmeans_robust.png)
+
+This visualization shows the clustering results using RobustScaler, which reduces the influence of outliers during feature scaling.
+
+### 4. K-Means with StandardScaler
+
+![K-Means StandardScaler](figures/kmeans_standard.png)
+
+This visualization shows the clustering results using StandardScaler, allowing comparison with the RobustScaler method.
 ## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
