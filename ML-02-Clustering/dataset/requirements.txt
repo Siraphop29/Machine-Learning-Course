@@ -1,0 +1,7 @@
+Libraly ที่ใช้รันโปรแกรม
+pandas
+numpy
+scikit-learn
+matplotlib
+คำสั่งนี้นำไปพิมพ์ใน terminal
+pip install -r requirements.txt
