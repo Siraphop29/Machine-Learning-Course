@@ -102,8 +102,6 @@ The clustering results show an imbalanced distribution, with most samples assign
 
 ## Visualization
 
-## Visualization
-
 ### 1. EEG Data Distribution
 
 ![EEG Boxplot](figures/eeg_boxplot.png)
